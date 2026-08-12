@@ -1,0 +1,81 @@
+{
+  "dataset": {
+    "rows": 772,
+    "cols": 31,
+    "fraud_count": 9,
+    "legit_count": 763,
+    "fraud_rate_pct": 1.166,
+    "duplicates": 7
+  },
+  "split": {
+    "train_rows": 617,
+    "test_rows": 155,
+    "train_fraud": 7,
+    "test_fraud": 2
+  },
+  "best_params": {
+    "Logistic Regression": {
+      "classifier__C": 1,
+      "classifier__class_weight": null,
+      "smote__k_neighbors": 3
+    },
+    "Random Forest": {
+      "classifier__class_weight": null,
+      "classifier__max_depth": null,
+      "classifier__n_estimators": 100,
+      "smote__k_neighbors": 1
+    }
+  },
+  "cv_roc_auc": {
+    "Logistic Regression": 0.73,
+    "Random Forest": 0.7289
+  },
+  "test_metrics": {
+    "Logistic Regression": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5131,
+      "accuracy": 0.9032,
+      "confusion_matrix": [
+        [
+          140,
+          13
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "Random Forest": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "roc_auc": 0.6242,
+      "accuracy": 0.9935,
+      "confusion_matrix": [
+        [
+          153,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "top_features": {
+    "Amount": 0.1497,
+    "V26": 0.1027,
+    "V23": 0.0686,
+    "V10": 0.0672,
+    "V1": 0.0661,
+    "V7": 0.0598,
+    "V5": 0.0596,
+    "V20": 0.0593,
+    "V24": 0.0381,
+    "Time": 0.0301
+  }
+}
